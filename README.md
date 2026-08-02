@@ -1,27 +1,73 @@
 # EduConnect
 
-EduConnect is a full-stack online learning platform built with React, Express, MongoDB, and JWT authentication. It includes:
+EduConnect is a modern full-stack online learning platform where instructors can create and manage courses, and students can browse, enroll, and review them.
 
-- Public course catalog with search and filters
-- Protected authentication and route guards
+## Features
+
+- User registration and login with JWT authentication
+- Protected routes for authenticated users
+- Public course catalog with search and filtering
 - Instructor dashboard for creating courses
 - Course enrollment and review flow
+- Clean React-based frontend and Express backend architecture
 
-## Run locally
+## Tech Stack
 
-1. Install dependencies at the root and in each app folder.
-2. Start the backend from the server folder.
-3. Start the frontend from the client folder.
+- Frontend: React + Vite + React Router
+- Backend: Node.js + Express
+- Authentication: JWT
+- Storage: In-memory demo data for local development
+
+## Project Structure
+
+- client/ - React frontend
+- server/ - Express backend API
+- .github/workflows/ - deployment workflow example
+
+## Local Setup
+
+1. Install dependencies
 
 ```bash
-npm install
 npm install --prefix client
 npm install --prefix server
+```
+
+2. Start the backend
+
+```bash
+cd server
+node server.js
+```
+
+3. Start the frontend in a second terminal
+
+```bash
+cd client
 npm run dev
 ```
 
-## Deployment notes
+4. Open the app in your browser
 
-- Set the VITE_API_URL environment variable for the frontend.
-- Set MONGO_URI and JWT_SECRET for the backend.
-- Deploy the frontend to Vercel/Netlify and the backend to Render/Railway/Heroku.
+- Frontend: http://localhost:5173/
+- Backend API: http://localhost:5000/
+
+## Environment Variables
+
+Create a .env file in the server folder if you want to use real environment-based settings:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
+
+## Deployment Notes
+
+- Frontend can be deployed to Vercel or Netlify
+- Backend can be deployed to Render, Railway, or Heroku
+- Set the frontend API URL using VITE_API_URL
+
+## License
+
+This project is for educational and portfolio purposes.
